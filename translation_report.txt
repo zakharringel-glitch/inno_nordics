@@ -1,0 +1,152 @@
+========================================================================
+NORWEGIAN TRANSLATION CHECK — REPORT
+Generated : 2026-05-26 17:17:06
+Total URLs: 1004
+========================================================================
+
+SUMMARY:
+  MISSING              42 ← NEEDS ATTENTION
+  WRONG_LANG            3 ← NEEDS ATTENTION
+  OK                  959
+
+========================================================================
+PROBLEM PAGES:
+
+[MISSING] https://innowise-nordics.com/blog/ai-webinar-on-data-management/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/blog/die-10-fuhrenden-unternehmen-fur-softwareentwicklung-in-deutschland/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/ai-solution-architect/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/angular-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/aqa-java-engineer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/aqa-javascript-engineer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/aqa-python-engineer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/blockchain-devops-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/data-analyst/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/data-governance-specialist/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/dba-dbd/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/delivery-manager-portfolio-manager-e-commerce-retail/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/devops-engineer-aws/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/devops-engineer-azure/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/devops-engineer-gcp/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/devsecops-engineer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/golang-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/java-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/lead-ml-ds-engineer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/net-developer-ai-expertise/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/net-developer-senior/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/net-fullstack-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/network-engineer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/nodejs-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/php-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/power-platform-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/react-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/rust-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/salesforce-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-bi-consultant/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-co-consultant/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-fi-consultant/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-hcm-consultant/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-pp-consultant/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-re-fx-consultant/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sap-security-consultant/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sharepoint-developer/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/solution-architect-blockchain/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/solution-architect-german/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/careers/sremonitoring-specialist/
+  Notes           : Page not found (404)
+
+[MISSING] https://innowise-nordics.com/case/ai-assisted-contract-parsing-platform/
+  Notes           : Page not found (404)
+
+[WRONG_LANG] https://innowise-nordics.com/custom-software-development-uk-ireland/
+  English markers : our team, we provide, our clients, we deliver, software development
+  Notes           : Score=1.00, lang='en-US'
+  Title           : Bespoke Software Development in UK & Ireland | Innowise
+
+[WRONG_LANG] https://innowise-nordics.com/da/
+  Notes           : Score=1.00, lang='da-DK'
+  Title           : Softwareudviklingsfirma | Innowise
+
+[WRONG_LANG] https://innowise-nordics.com/fi/
+  Notes           : Score=0.79, lang='fi-FI'
+  Title           : Ohjelmistokehitysyhtiö | Innowise
